@@ -1,0 +1,6 @@
+{% extends "chat/base.html" %}{% block title %}Архив{% endblock %}{% block content %}<h1>Архив<span>.</span></h1>
+<form class="surface filters" method="get">{{ form.as_div }}<button>Найти</button></form>
+<section class="surface"><h2>Сообщения</h2>{% include "chat/items.html" with items=page.object_list %}{% if not page.object_list %}<p>Сообщений не найдено.</p>{% endif %}
+{% if page.has_previous %}<a href="?{{ query }}&amp;page={{ page.previous_page_number }}">Предыдущая страница</a>{% endif %}
+{% if page.has_next %}<a href="?{{ query }}&amp;page={{ page.next_page_number }}">Следующая страница</a>{% endif %}</section>
+{% if posts %}<section class="surface"><h2>Публикации</h2>{% for post in posts %}<p><a href="{% url 'post' post.slug %}">{{ post.title }}</a></p>{% endfor %}</section>{% endif %}{% endblock %}

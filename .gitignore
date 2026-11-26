@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+db.sqlite3*
+uploads/
+collected_static/
+local-mail/
+.env
+
+materials/*.docx
+~$*
+.replica-secret

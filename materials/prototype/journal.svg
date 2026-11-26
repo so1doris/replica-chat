@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img">
+  <title>Журнал</title>
+  <rect x="0" y="0" width="1280" height="800" rx="0" fill="#F5F6FA" />
+  <rect x="0" y="0" width="232" height="800" rx="0" fill="#162336" />
+  <rect x="22" y="33" width="37" height="36" rx="8" fill="#FF8A54" />
+  <text x="31" y="54.68" font-size="27" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#192435">р</text>
+  <text x="69" y="56.84" font-size="26" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#FFFFFF">Реплика</text>
+  <text x="25" y="164.28" font-size="17" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#D0D8E0">≋</text>
+  <text x="54" y="163.6" font-size="15" font-family="Segoe UI, sans-serif" font-weight="normal" fill="#FFFFFF">Общий эфир</text>
+  <text x="25" y="216.28" font-size="17" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#D0D8E0">≡</text>
+  <text x="54" y="215.6" font-size="15" font-family="Segoe UI, sans-serif" font-weight="normal" fill="#FFFFFF">Архив</text>
+  <rect x="12" y="244" width="208" height="44" rx="8" fill="#25394F" />
+  <rect x="12" y="256" width="3" height="20" rx="1" fill="#FF8A54" />
+  <text x="25" y="268.28" font-size="17" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#FF8A54">▤</text>
+  <text x="54" y="267.6" font-size="15" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#FFFFFF">Журнал</text>
+  <text x="25" y="670.28" font-size="17" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#D0D8E0">○</text>
+  <text x="54" y="669.6" font-size="15" font-family="Segoe UI, sans-serif" font-weight="normal" fill="#FFFFFF">Личный кабинет</text>
+  <text x="25" y="722.28" font-size="17" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#D0D8E0">✉</text>
+  <text x="54" y="721.6" font-size="15" font-family="Segoe UI, sans-serif" font-weight="normal" fill="#FFFFFF">Обратная связь</text>
+  <text x="274" y="72.24" font-size="36" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#192435">Журнал</text>
+  <rect x="274" y="121" width="966" height="326" rx="12" fill="#FFFFFF" stroke="#C9D1DA" />
+  <text x="302" y="160.76" font-size="14" font-family="Segoe UI, sans-serif" font-weight="normal" fill="#506078">26 ноября 2026</text>
+  <text x="302" y="210.0" font-size="25" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#192435">Как отправить документ</text>
+  <text x="302" y="255.12" font-size="18" font-family="Segoe UI, sans-serif" font-weight="normal" fill="#192435">Короткая инструкция для участников общего эфира.</text>
+  <rect x="302" y="346" width="114" height="44" rx="8" fill="#FF8A54" />
+  <text x="316" y="371.44" font-size="16" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#192435">Читать</text>
+  <a href="chat.svg" tabindex="0">
+    <title>Общий эфир</title>
+    <rect x="12" y="140" width="208" height="44" fill="transparent" />
+  </a>
+  <a href="archive.svg" tabindex="0">
+    <title>Архив</title>
+    <rect x="12" y="192" width="208" height="44" fill="transparent" />
+  </a>
+  <a href="journal.svg" tabindex="0">
+    <title>Журнал</title>
+    <rect x="12" y="244" width="208" height="44" fill="transparent" />
+  </a>
+  <a href="profile.svg" tabindex="0">
+    <title>Личный кабинет</title>
+    <rect x="12" y="646" width="208" height="44" fill="transparent" />
+  </a>
+  <a href="feedback.svg" tabindex="0">
+    <title>Обратная связь</title>
+    <rect x="12" y="698" width="208" height="44" fill="transparent" />
+  </a>
+  <a href="entry.svg" tabindex="0">
+    <title>Как отправить документ</title>
+    <rect x="302" y="346" width="114" height="44" fill="transparent" />
+  </a>
+</svg>

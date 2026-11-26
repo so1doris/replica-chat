@@ -1,0 +1,11 @@
+{% extends "chat/base.html" %}{% block content %}
+<header class="hero"><div><h1>Общий эфир<span>.</span></h1><p>Открытая переписка участников</p></div><div class="wave" aria-hidden="true">{% for column in "123456789" %}<i></i>{% endfor %}</div></header>
+<div class="columns"><section class="panel stream"><div class="panelhead"><h2>Лента сообщений</h2><span id="live" role="status">Автообновление</span></div>
+<div id="scrollbox"><div id="items" role="log" aria-label="Сообщения" aria-live="polite" data-cursor="{{ cursor }}">{% include "chat/items.html" %}</div>
+{% if not cursor %}<div id="empty"><b aria-hidden="true">“</b><h3>Начнём разговор?</h3><p>Здесь появится первая реплика.</p></div>{% endif %}</div>
+{% if user.is_authenticated %}<form class="composer" id="composer" action="/messages/" method="post" enctype="multipart/form-data">{% csrf_token %}
+<label class="sr" for="compose">Сообщение</label><textarea id="compose" name="text" rows="2" maxlength="3000" placeholder="Напишите сообщение…"></textarea>
+<div class="tools"><label class="file">Прикрепить файл<input type="file" name="file" accept=".pdf,.doc,.docx,.xls,.odt"></label><button>Отправить</button></div><small id="file-name"></small><p id="error" role="alert"></p></form>
+{% else %}<div class="join"><div><strong>Присоединиться к разговору</strong><p>Войдите, чтобы отправлять сообщения и файлы.</p></div><a class="btn" href="/login/">Войти</a></div>{% endif %}</section>
+<aside class="rail"><section class="journalcard"><div class="art" aria-hidden="true"><i></i><i></i><i></i></div><h2>Журнал</h2>{% for post in posts %}<a class="story" href="{% url 'post' post.slug %}">{{ post.title }}</a>{% empty %}<p>Публикаций пока нет.</p>{% endfor %}<a class="under" href="/blog/">Все публикации</a></section>
+<section class="formats"><h2>Вложения</h2><p>К сообщению можно приложить один документ до 5 МБ.</p><small>PDF · DOC · DOCX · XLS · ODT</small></section></aside></div>{% endblock %}

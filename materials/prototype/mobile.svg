@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img">
+  <title>Общий эфир · смартфон</title>
+  <rect x="0" y="0" width="390" height="844" rx="0" fill="#F5F6FA" />
+  <rect x="0" y="0" width="390" height="60" rx="0" fill="#162336" />
+  <rect x="16" y="17" width="27" height="26" rx="6" fill="#FF8A54" />
+  <text x="22" y="33.12" font-size="18" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#192435">р</text>
+  <text x="55" y="33.64" font-size="21" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#FFFFFF">Реплика</text>
+  <text x="280" y="32.44" font-size="16" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#FFFFFF">Кабинет</text>
+  <rect x="0" y="60" width="390" height="46" rx="0" fill="#FFFFFF" />
+  <text x="18" y="85.6" font-size="15" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#AF4217">Эфир</text>
+  <text x="100" y="85.6" font-size="15" font-family="Segoe UI, sans-serif" font-weight="normal" fill="#192435">Архив</text>
+  <text x="190" y="85.6" font-size="15" font-family="Segoe UI, sans-serif" font-weight="normal" fill="#192435">Журнал</text>
+  <text x="302" y="85.6" font-size="15" font-family="Segoe UI, sans-serif" font-weight="normal" fill="#192435">Связь</text>
+  <rect x="18" y="102" width="41" height="3" rx="0" fill="#FF8A54" />
+  <text x="16" y="149.36" font-size="29" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#192435">Общий эфир</text>
+  <rect x="16" y="184" width="358" height="638" rx="12" fill="#FFFFFF" stroke="#C9D1DA" />
+  <text x="30" y="214.76" font-size="14" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#506078">Сегодня</text>
+  <rect x="30" y="230" width="330" height="1" rx="0" fill="#C9D1DA" />
+  <rect x="30" y="252" width="32" height="32" rx="10" fill="#FFE2D2" />
+  <text x="40" y="271.44" font-size="16" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#192435">А</text>
+  <text x="72" y="265.44" font-size="16" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#192435">Алина</text>
+  <text x="136" y="264.92" font-size="13" font-family="Segoe UI, sans-serif" font-weight="normal" fill="#506078">10:20</text>
+  <text x="72" y="291.6" font-size="15" font-family="Segoe UI, sans-serif" font-weight="normal" fill="#192435">Доброе утро! Кто подготовил</text>
+  <text x="72" y="313.6" font-size="15" font-family="Segoe UI, sans-serif" font-weight="normal" fill="#192435">файл для семинара?</text>
+  <rect x="30" y="364" width="32" height="32" rx="10" fill="#DEE7F2" />
+  <text x="40" y="383.44" font-size="16" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#192435">И</text>
+  <text x="72" y="377.44" font-size="16" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#192435">Илья</text>
+  <text x="136" y="376.92" font-size="13" font-family="Segoe UI, sans-serif" font-weight="normal" fill="#506078">10:22</text>
+  <text x="72" y="403.6" font-size="15" font-family="Segoe UI, sans-serif" font-weight="normal" fill="#192435">Прикрепляю план обсуждения.</text>
+  <rect x="72" y="420" width="182" height="36" rx="6" fill="#F5F6FA" stroke="#C9D1DA" />
+  <text x="82" y="440.76" font-size="14" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#AF4217">План семинара.pdf</text>
+  <rect x="30" y="504" width="32" height="32" rx="10" fill="#FFE2D2" />
+  <text x="40" y="523.44" font-size="16" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#192435">А</text>
+  <text x="72" y="517.44" font-size="16" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#192435">Алина</text>
+  <text x="136" y="516.92" font-size="13" font-family="Segoe UI, sans-serif" font-weight="normal" fill="#506078">10:24</text>
+  <text x="72" y="543.6" font-size="15" font-family="Segoe UI, sans-serif" font-weight="normal" fill="#192435">Спасибо! До встречи на занятии.</text>
+  <rect x="30" y="678" width="330" height="1" rx="0" fill="#C9D1DA" />
+  <rect x="30" y="696" width="330" height="44" rx="8" fill="#F5F6FA" stroke="#C9D1DA" />
+  <text x="42" y="721.44" font-size="16" font-family="Segoe UI, sans-serif" font-weight="normal" fill="#506078">Напишите сообщение…</text>
+  <text x="30" y="771.76" font-size="14" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#AF4217">Прикрепить файл</text>
+  <rect x="238" y="750" width="122" height="44" rx="8" fill="#FF8A54" />
+  <text x="252" y="775.44" font-size="16" font-family="Segoe UI, sans-serif" font-weight="bold" fill="#192435">Отправить</text>
+  <a href="profile.svg" tabindex="0">
+    <title>Личный кабинет</title>
+    <rect x="260" y="0" width="123" height="60" fill="transparent" />
+  </a>
+  <a href="chat.svg" tabindex="0">
+    <title>Общий эфир</title>
+    <rect x="18" y="60" width="76" height="44" fill="transparent" />
+  </a>
+  <a href="archive.svg" tabindex="0">
+    <title>Архив</title>
+    <rect x="100" y="60" width="76" height="44" fill="transparent" />
+  </a>
+  <a href="journal.svg" tabindex="0">
+    <title>Журнал</title>
+    <rect x="190" y="60" width="76" height="44" fill="transparent" />
+  </a>
+  <a href="feedback.svg" tabindex="0">
+    <title>Обратная связь</title>
+    <rect x="302" y="60" width="76" height="44" fill="transparent" />
+  </a>
+</svg>

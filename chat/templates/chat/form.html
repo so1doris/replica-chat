@@ -1,0 +1,3 @@
+{% extends "chat/base.html" %}{% block title %}{{ title }}{% endblock %}{% block content %}<h1>{{ title }}<span>.</span></h1>
+<form class="surface entry" method="post">{% csrf_token %}{{ form.as_div }}<button>{{ submit }}</button>
+{% if request.path == '/login/' %}<p><a href="/register/">Создать аккаунт</a></p>{% endif %}{% if request.path == '/register/' %}<p><a href="/login/">Уже есть аккаунт? Войти</a></p>{% endif %}</form>{% endblock %}

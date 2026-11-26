@@ -1,0 +1,12 @@
+{% load static %}<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}Общий эфир{% endblock %} · Реплика</title><link rel="stylesheet" href="{% static 'chat/style.css' %}">
+<script src="{% static 'chat/app.js' %}" defer></script></head>
+<body><a class="skip" href="#main">К содержанию</a><aside class="sidebar"><a href="/" class="brand"><i aria-hidden="true">р</i>Реплика</a>
+<nav aria-label="Основная навигация"><a href="/" {% if request.resolver_match.url_name == 'home' %}aria-current="page"{% endif %}><b>#</b> Общий эфир</a>
+<a href="/search/" {% if request.path == '/search/' %}aria-current="page"{% endif %}><b>⌕</b> Архив</a>
+<a href="/blog/" {% if '/blog/' in request.path %}aria-current="page"{% endif %}><b>▤</b> Журнал</a></nav>
+<div class="navfoot"><a href="/feedback/">Обратная связь</a>{% if user.is_authenticated %}<a href="/profile/">{{ user.username }}</a>{% else %}<a href="/login/">Вход в аккаунт</a>{% endif %}</div></aside>
+<main id="main"><header class="top"><span>Пространство общения</span><span>{% if user.is_authenticated %}<a href="/profile/">{{ user.username }}</a>{% else %}Гостевой доступ{% endif %}</span></header>
+{% for message in messages %}<p class="notice" role="status">{{ message }}</p>{% endfor %}
+{% block content %}{% endblock %}</main></body></html>
